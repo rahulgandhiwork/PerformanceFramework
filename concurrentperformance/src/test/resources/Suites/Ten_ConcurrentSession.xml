@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<suite configfailurepolicy="continue" name="PageLoadTest" verbose="1" parallel="methods" thread-count="10">
+    <test configfailurepolicy="continue" name="PageLoadTest" preserve-order="true">
+        <classes>
+            <class name="scripts.novartisManagement.Ten_ConcurrentSession_Test"/>
+        </classes>
+    </test>
+</suite>
